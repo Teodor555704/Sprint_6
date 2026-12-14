@@ -35,3 +35,8 @@
 ## Технологии
 
 Python 3, Pytest, Selenium WebDriver (Firefox), Allure, Page Object Model
+## Как запустить
+
+1. Установить зависимости: pip install -r requirements.txt
+2. Запустить тесты: pytest tests --alluredir=allure-results
+3. Открыть отчёт: allure serve allure-results
