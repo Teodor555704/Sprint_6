@@ -5,7 +5,7 @@ from data import FAQ
 from pages.main_page import MainPage
 
 
-@allure.feature('Раздел «Вопросы о важном»')
+@allure.feature('Вопросы о важном')
 class TestFAQ:
 
     @allure.title('Вопрос №{number}: по клику открывается соответствующий текст')
@@ -15,5 +15,5 @@ class TestFAQ:
         main_page.open_main_page()
         main_page.click_faq_question(number)
         actual_text = main_page.get_faq_answer_text(number)
-        expected_text = FAQ.get_answer(number)
+        expected_text = FAQ[number]['a']
         assert actual_text == expected_text
